@@ -1,5 +1,7 @@
 # iCUE PH – Your Daily Source of Truth
 
+A prototype project to the subject Technopreneurship to enhance prototyping and pitching skills
+
 iCUE PH is a Flutter app concept that centralizes **verified** school announcements, LGU memos, weather forecasts, and disaster alerts for communities in the Philippines.
 
 This project includes:
